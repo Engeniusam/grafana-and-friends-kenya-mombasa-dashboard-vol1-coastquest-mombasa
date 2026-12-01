@@ -274,7 +274,8 @@ Instrumented the application with **Grafana Faro** for Real User Monitoring (RUM
 - **Grafana Faro Dashboard:** `[Add your Grafana Faro Dashboard link here](https://your-grafana-instance.grafana.net/d/your-dashboard-id)`
 
 <!-- Replace the placeholder below with a screenshot of your Grafana Faro dashboard -->
-> **Dashboard Preview:** *Add your Grafana Faro dashboard screenshot here (e.g., `![Grafana Faro Dashboard](docs/grafana-faro-dashboard.png)`).*
+> **Dashboard Preview:** *<img width="2188" height="1296" alt="image" src="https://github.com/user-attachments/assets/39592c3c-304f-49d7-8754-92611bf2e327" />
+ (e.g., `![Grafana Faro Dashboard](docs/grafana-faro-dashboard.png)`).*
 
 ---
 
